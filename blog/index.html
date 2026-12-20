@@ -34,7 +34,11 @@
   .post-card a { color: var(--ink); font-family: 'DM Serif Display', serif; font-size: 1.5rem; text-decoration: none; }
   .post-card a:hover { color: var(--green); }
   .post-card p:last-child { margin-top: .35rem; color: var(--muted); font-size: .85rem; }
-  .author-link { display: inline-block; margin-top: 2.5rem; color: var(--green); font-size: .8rem; font-weight: 500; text-underline-offset: .2em; }
+  .publishing { margin-top: 3.5rem; padding: 1.75rem; border: 1px solid var(--line); background: var(--panel); }
+  .publishing h2 { font-size: 1.35rem; }
+  .publishing p { margin-top: .35rem; color: var(--muted); font-size: .85rem; }
+  .publishing-links { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; margin-top: 1rem; }
+  .author-link { color: var(--green); font-size: .8rem; font-weight: 500; text-underline-offset: .2em; }
   footer { max-width: 1100px; margin: 0 auto; padding: 2.5rem 4rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .75rem; }
   @media (max-width: 800px) {
     nav { padding: 1rem 1.25rem; }
@@ -72,9 +76,15 @@
     <div id="post-list" aria-live="polite"></div>
   </section>
 
-  <a class="author-link" href="https://github.com/sumpthin/sumpthin.github.io/tree/main/content/blog">Edit Markdown posts on GitHub</a>
-  <a class="author-link" href="https://github.com/sumpthin/sumpthin.github.io/upload/main/blog/images">Upload blog images</a>
-  <a class="author-link" href="https://github.com/sumpthin/sumpthin.github.io/actions/workflows/publish-blog.yml">Use the guided publisher</a>
+  <section class="publishing" aria-labelledby="publishing-heading">
+    <h2 id="publishing-heading">Publish a post</h2>
+    <p>Write Markdown or use the guided form. Published posts are built automatically.</p>
+    <div class="publishing-links">
+      <a class="author-link" href="https://github.com/sumpthin/sumpthin.github.io/actions/workflows/publish-blog.yml">Open guided publisher</a>
+      <a class="author-link" href="https://github.com/sumpthin/sumpthin.github.io/new/main/content/blog">Write in Markdown</a>
+      <a class="author-link" href="https://github.com/sumpthin/sumpthin.github.io/upload/main/blog/images">Upload an image</a>
+    </div>
+  </section>
 </main>
 <footer>Blog · Shyam Sundar D.</footer>
 <script>
