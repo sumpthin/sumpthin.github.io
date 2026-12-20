@@ -5,6 +5,7 @@
 Open [`/admin/`](../admin/) to write and publish posts on the portfolio itself.
 The editor uses Decap CMS and saves posts as Markdown in `content/blog/`.
 Images uploaded through the editor are stored in `blog/images/`.
+In the post body, use the image button in the Markdown toolbar to upload and insert an image.
 
 ### One-time Netlify GitHub OAuth setup
 
