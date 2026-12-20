@@ -90,7 +90,7 @@
   const postList = document.getElementById('post-list');
   const emptyState = document.getElementById('empty-state');
 
-  fetch('./posts.json')
+  fetch(`./posts.json?v=${Date.now()}`)
     .then((response) => {
       if (!response.ok) throw new Error(`Blog posts request failed: ${response.status}`);
       return response.json();
