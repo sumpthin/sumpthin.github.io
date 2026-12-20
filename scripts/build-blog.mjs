@@ -12,7 +12,6 @@ const excludedDirectories = new Set([
   ".git",
   ".vscode",
   ".github",
-  "admin",
   ".parcel-cache",
   "content",
   "dist",

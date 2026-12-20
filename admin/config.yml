@@ -1,0 +1,40 @@
+backend:
+  name: github
+  repo: sumpthin/sumpthin.github.io
+  branch: main
+  base_url: https://api.netlify.com
+  auth_endpoint: auth
+
+site_url: https://sumpthin.github.io
+display_url: https://sumpthin.github.io
+
+publish_mode: simple
+media_folder: blog/images
+public_folder: ../images
+
+collections:
+  - name: posts
+    label: Blog Posts
+    label_singular: Blog Post
+    folder: content/blog
+    create: true
+    delete: true
+    slug: "{{slug}}"
+    extension: md
+    format: frontmatter
+    fields:
+      - label: Title
+        name: title
+        widget: string
+      - label: Publish Date
+        name: date
+        widget: datetime
+        format: "YYYY-MM-DD"
+        date_format: "YYYY-MM-DD"
+        time_format: false
+      - label: Summary
+        name: description
+        widget: text
+      - label: Body
+        name: body
+        widget: markdown

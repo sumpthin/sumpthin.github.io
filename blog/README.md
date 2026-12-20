@@ -1,5 +1,19 @@
 # Blog publishing
 
+## In-site editor
+
+Open [`/admin/`](../admin/) to write and publish posts on the portfolio itself.
+The editor uses Decap CMS and saves posts as Markdown in `content/blog/`.
+Images uploaded through the editor are stored in `blog/images/`.
+
+### One-time Netlify sign-in setup
+
+1. Create a free Netlify account and add this GitHub repository as a Netlify site.
+2. Open **Site configuration → Identity** and enable Identity.
+3. Open **Identity → Registration preferences** and choose **Invite only**.
+4. Open **Identity → Services** and enable Git Gateway.
+5. Open the GitHub repository under `/admin/` and sign in.
+
 Edit Markdown posts directly in [`content/blog/`](https://github.com/sumpthin/sumpthin.github.io/tree/main/content/blog),
 or [create a new Markdown post](https://github.com/sumpthin/sumpthin.github.io/new/main/content/blog).
 Commit changes to `main`; GitHub Actions automatically builds and publishes the
