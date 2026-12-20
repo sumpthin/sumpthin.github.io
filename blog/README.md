@@ -6,13 +6,23 @@ Open [`/admin/`](../admin/) to write and publish posts on the portfolio itself.
 The editor uses Decap CMS and saves posts as Markdown in `content/blog/`.
 Images uploaded through the editor are stored in `blog/images/`.
 
-### One-time Netlify sign-in setup
+### One-time Netlify GitHub OAuth setup
 
-1. Create a free Netlify account and add this GitHub repository as a Netlify site.
-2. Open **Site configuration → Identity** and enable Identity.
-3. Open **Identity → Registration preferences** and choose **Invite only**.
-4. Open **Identity → Services** and enable Git Gateway.
-5. Open the GitHub repository under `/admin/` and sign in.
+This setup is free for a small personal site:
+
+1. Create a free Netlify account.
+2. Open **Add new project → Import an existing project**.
+3. Connect GitHub and select `sumpthin/sumpthin.github.io`.
+4. You can leave the build command empty and set the publish directory to `/` for this OAuth-only site.
+5. In GitHub, open **Settings → Developer settings → OAuth Apps**.
+6. Select **New OAuth App**.
+7. Set the callback URL to `https://api.netlify.com/auth/done`.
+8. Copy the GitHub OAuth app's **Client ID** and generate a **Client Secret**.
+9. In Netlify, open **Project configuration → Security → OAuth**.
+10. Select **Install Provider**, choose **GitHub**, and enter the Client ID and Client Secret.
+11. Open `https://sumpthin.github.io/admin/` and sign in with GitHub.
+
+The GitHub account must have write access to `sumpthin/sumpthin.github.io`.
 
 Edit Markdown posts directly in [`content/blog/`](https://github.com/sumpthin/sumpthin.github.io/tree/main/content/blog),
 or [create a new Markdown post](https://github.com/sumpthin/sumpthin.github.io/new/main/content/blog).

@@ -2,8 +2,6 @@ backend:
   name: github
   repo: sumpthin/sumpthin.github.io
   branch: main
-  base_url: https://api.netlify.com
-  auth_endpoint: auth
 
 site_url: https://sumpthin.github.io
 display_url: https://sumpthin.github.io
