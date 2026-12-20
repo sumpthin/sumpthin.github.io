@@ -23,7 +23,7 @@ This setup is free for a small personal site:
 11. Open `https://sumpthin.github.io/admin/` and sign in with GitHub.
 
 The GitHub account must have write access to `sumpthin/sumpthin.github.io`.
-The Netlify project ID is configured as `backend.site_id` in
+The Netlify project ID is configured as `backend.site_domain` in
 [`admin/config.yml`](../admin/config.yml).
 
 Edit Markdown posts directly in [`content/blog/`](https://github.com/sumpthin/sumpthin.github.io/tree/main/content/blog),
