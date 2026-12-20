@@ -2,6 +2,7 @@ backend:
   name: github
   repo: sumpthin/sumpthin.github.io
   branch: main
+  site_id: 9b856243-e2ce-4b7f-99e5-fc191a616764
 
 site_url: https://sumpthin.github.io
 display_url: https://sumpthin.github.io
